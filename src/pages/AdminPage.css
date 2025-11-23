@@ -1,0 +1,222 @@
+.admin-page {
+  background: #f5f5f5;
+  min-height: calc(100vh - 56px);
+}
+
+/* ---------- SIDEBAR ---------- */
+.admin-sidebar {
+  background: #1d8aa5;
+  color: #ffffff;
+  min-height: calc(100vh - 56px);
+  padding: 18px 12px;
+}
+
+.admin-sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.admin-avatar-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #0f667b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-avatar-initials {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.admin-avatar-text {
+  line-height: 1.1;
+}
+
+.admin-avatar-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.admin-avatar-role {
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+.admin-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-menu-item {
+  width: 100%;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-menu-item.active {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1d8aa5;
+  font-weight: 700;
+}
+
+.admin-menu-item:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.admin-main {
+  padding: 24px 32px;
+  background: #f5f5f5;
+}
+
+.admin-section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.admin-subtitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* Stat cards */
+.admin-stat-card {
+  background: #1f8aa7;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.admin-stat-label {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.admin-stat-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Chart card */
+.admin-chart-card {
+  border-radius: 10px;
+  border: none;
+}
+
+.admin-chart-header {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.admin-chart-placeholder {
+  height: 120px;
+  background: #f3f3f3;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-chart-line {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  bottom: 20%;
+  height: 2px;
+  background: #2a8ca4;
+  transform: rotate(-10deg);
+}
+
+/* Activity feed */
+.admin-activity-card {
+  border-radius: 10px;
+  border: none;
+  background: #dedede;
+  margin-bottom: 12px;
+}
+
+.admin-activity-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #c1c1c1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.admin-activity-icon i {
+  font-size: 16px;
+}
+
+.admin-activity-text {
+  font-size: 0.95rem;
+}
+
+/* Side cards */
+.admin-side-card {
+  border-radius: 10px;
+  border: none;
+  background: #f1f1f1;
+}
+
+.admin-side-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.admin-side-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.admin-side-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #d3d3d3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-side-text {
+  font-size: 0.85rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 767px) {
+  .admin-sidebar {
+    display: none;
+  }
+
+  .admin-main {
+    padding: 16px;
+  }
+
+  .admin-page {
+    min-height: auto;
+  }
+}

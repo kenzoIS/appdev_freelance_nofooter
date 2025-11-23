@@ -1,28 +1,51 @@
 import React from 'react';
 import { Navbar, Nav, Container, Button } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
+import siteLogo from '../assets/logo.png';
 
 const MainNavbar = () => {
   return (
     <Navbar bg="light" expand="lg" className="border-bottom">
-      <Container>
-        <Navbar.Brand as={Link} to="/">Freelance Finder</Navbar.Brand>
+      <Container fluid className="px-4">
+        <Navbar.Brand
+          as={Link}
+          to="/"
+          className="d-flex align-items-center"
+          style={{ marginLeft: "0" }}
+        >
+          <img
+            src={siteLogo}
+            alt="Freelance Finder logo"
+            className="me-2"
+            style={{ height: '80px', width: 'auto' }}
+          />
+        </Navbar.Brand>
 
         <Navbar.Toggle aria-controls="main-navbar" />
         <Navbar.Collapse id="main-navbar">
           <Nav className="ms-auto align-items-center">
-            <Nav.Link as={Link} to="/">About Us</Nav.Link>
-            <Nav.Link as={Link} to="/">How it Works</Nav.Link>
-            <Nav.Link as={Link} to="/">Contact</Nav.Link>
+
+            <Nav.Link as={Link} to="/about">About Us</Nav.Link>
+
+            {/* ✅ FIXED ROUTE */}
+            <Nav.Link as={Link} to="/how-it-works">
+              How it Works
+            </Nav.Link>
+
+            {/* ✅ FIXED ROUTE */}
+            <Nav.Link as={Link} to="/contact">
+              Contact
+            </Nav.Link>
 
             <Button
               as={Link}
-              to="/login"
+              to="/"
               variant="outline-dark"
               className="ms-3 rounded-pill px-4"
             >
-              Sign up
+              Home
             </Button>
+
           </Nav>
         </Navbar.Collapse>
       </Container>

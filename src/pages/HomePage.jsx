@@ -1,50 +1,52 @@
+// src/pages/HomePage.jsx
 import React from 'react';
-import { Container, Row, Col, Button, Image } from 'react-bootstrap';
+import { Button } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
-import heroImg from '../assets/page1.jpg'; // adjust path if different
+import './HomePage.css';
+import MainNavbar from '../components/MainNavbar'; // Import the MainNavbar
+
+/* HERO IMAGE */
+import heroImg from '../assets/homepagelogo.png';
 
 const HomePage = () => {
   return (
     <>
-      <section className="hero-section py-5 text-center">
-        <Container>
-          <h1 className="mb-5 hero-title">
-            Find Your Perfect Freelance, Instantly
-          </h1>
+      {/* MainNavbar added here */}
+      <MainNavbar />
 
-          <Row className="justify-content-center">
-            <Col xs={12} md={8} lg={6} className="position-relative">
-              <Image
-                src={heroImg}
-                alt="Freelancers"
-                fluid
-                className="hero-img rounded"
-              />
+      {/* MAIN HOMEPAGE CONTENT */}
+      <div className="homepage-container">
+        {/* Professional large centered caption */}
+        <h1 className="homepage-title">
+          BUILD YOUR PROFILE AND GET DISCOVERED
+        </h1>
 
-              <div className="hero-button-row d-flex gap-3">
-                <Button
-                  as={Link}
-                  to="/login"
-                  variant="secondary"
-                  size="lg"
-                  className="rounded-pill px-4"
-                >
-                  Sign up
-                </Button>
-                <Button
-                  variant="primary"
-                  size="lg"
-                  className="rounded-pill px-4"
-                >
-                  Browse Professionals
-                </Button>
-              </div>
-            </Col>
-          </Row>
-        </Container>
-      </section>
+        {/* Hero Illustration */}
+        <img
+          src={heroImg}
+          alt="Freelancers"
+          className="hero-img"
+        />
 
-      <div className="bottom-bar" />
+        {/* Role Buttons */}
+        <div className="button-row">
+          <Button
+            as={Link}
+            to="/login"
+            className="btn-pill btn-primary-pill"
+          >
+            Freelance
+          </Button>
+
+          <Button
+            as={Link}
+            to="/admin-login"
+            className="btn-pill btn-secondary-pill"
+          >
+            Admin
+          </Button>
+        </div>
+      </div>
     </>
   );
 };
