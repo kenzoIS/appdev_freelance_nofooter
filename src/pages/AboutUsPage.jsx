@@ -2,6 +2,7 @@
 import React from "react";
 import "./AboutUsPage.css";
 import MainNavbar from "../components/MainNavbar";
+import MainFooter from '../components/MainFooter';
 
 const AboutUsPage = () => {
   return (
@@ -39,6 +40,7 @@ const AboutUsPage = () => {
         </div>
       </div>
     </div>
+    <MainFooter />
     </>
   );
 };

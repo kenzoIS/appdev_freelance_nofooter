@@ -1,9 +1,13 @@
 // src/pages/PrivacyPolicyPage.jsx
 import React from "react";
 import "./PrivacyPolicyPage.css";
+import MainNavbar from "../components/MainNavbar";
+import MainFooter from '../components/MainFooter';
 
 const PrivacyPolicyPage = () => {
   return (
+    <>
+    <MainNavbar />
     <div className="policy-page">
       <div className="policy-main">
         <div className="policy-content">
@@ -39,6 +43,8 @@ const PrivacyPolicyPage = () => {
 
    
     </div>
+    <MainFooter />
+    </>
   );
 };
 

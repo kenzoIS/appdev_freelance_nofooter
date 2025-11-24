@@ -25,6 +25,18 @@
   justify-content: center;
 }
 
+/* ANIMATION KEYFRAMES */
+@keyframes howFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* individual card */
 .about-card {
   background: #ffffff;
@@ -35,7 +47,14 @@
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   text-align: center;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
+    /* smooth hover + entry animation */
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  animation: howFadeUp 0.6s ease-out both;
 }
+
+
 
 .about-card:hover {
   transform: translateY(-4px);

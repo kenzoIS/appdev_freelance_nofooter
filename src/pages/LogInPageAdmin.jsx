@@ -4,6 +4,7 @@ import { Container, Row, Col, Card, Tabs, Tab, Form, Button, InputGroup } from "
 import { useNavigate } from "react-router-dom";
 import "./LogInPageAdmin.css";
 import MainNavbar from "../components/MainNavbar";
+import AdminFooter from '../components/AdminFooter';
 
 
 const LogInPageAdmin = () => {
@@ -167,7 +168,7 @@ const LogInPageAdmin = () => {
       </div>
 
       {/* Admin-only footer with no Privacy/Work links */}
-     
+     <AdminFooter />
     </>
   );
 };

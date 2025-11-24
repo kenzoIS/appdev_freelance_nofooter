@@ -1,4 +1,3 @@
-// src/pages/LogInPage.jsx
 import React from "react";
 import {
   Container,
@@ -14,14 +13,15 @@ import {
 import { useNavigate } from "react-router-dom";
 import MainNavbar from "../components/MainNavbar"; // Import MainNavbar
 import "./LogInPage.css";
+import MainFooter from '../components/MainFooter';
 
 const LoginPage = () => {
   const navigate = useNavigate();
 
   const handleLogin = (e) => {
     e.preventDefault();
-    // TODO: add authentication later
-    navigate("/profile");
+    // After successful login, navigate to the Freelance Dashboard
+    navigate("/freelance-dashboard");  // Redirect to Freelance Dashboard
   };
 
   const handleSignup = (e) => {
@@ -187,6 +187,7 @@ const LoginPage = () => {
           </Row>
         </Container>
       </div>
+      <MainFooter />
     </>
   );
 };

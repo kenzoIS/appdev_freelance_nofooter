@@ -4,7 +4,7 @@ import { Button } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import './HomePage.css';
 import MainNavbar from '../components/MainNavbar'; // Import the MainNavbar
-
+import MainFooter from '../components/MainFooter';
 /* HERO IMAGE */
 import heroImg from '../assets/homepagelogo.png';
 
@@ -13,7 +13,6 @@ const HomePage = () => {
     <>
       {/* MainNavbar added here */}
       <MainNavbar />
-
       {/* MAIN HOMEPAGE CONTENT */}
       <div className="homepage-container">
         {/* Professional large centered caption */}
@@ -46,6 +45,8 @@ const HomePage = () => {
             Admin
           </Button>
         </div>
+             
+        <MainFooter />
       </div>
     </>
   );

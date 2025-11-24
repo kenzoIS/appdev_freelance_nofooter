@@ -3,7 +3,7 @@ import React from "react";
 import "./ContactPage.css";
 import logoImg from "../assets/logo.png"; // your contact illustration
 import MainNavbar from "../components/MainNavbar";
-
+import MainFooter from '../components/MainFooter';
 const ContactPage = () => {
   return (
     <>
@@ -80,6 +80,7 @@ const ContactPage = () => {
         </div>
       </div>
     </div>
+    <MainFooter />
     </>
   );
 };

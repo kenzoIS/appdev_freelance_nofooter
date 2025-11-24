@@ -1,0 +1,251 @@
+/* Root container under the navbar */
+.profile-page-simple {
+  background: #f5f5f5;
+  min-height: 100vh; /* Use full viewport height */
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0; /* Ensure no extra bottom padding */
+}
+
+
+/* Main content area */
+.profile-main {
+  flex: 1;  /* Take up the full available space */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 24px 40px;
+}
+
+
+/* Grid: left form / right identity card */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 2.4fr 1.4fr; /* Left (form) and right (identity card) */
+  gap: 40px;
+  width: 100%;
+  height: 100%; /* Ensure layout fills full height */
+  margin-top: 0; /* Prevent extra space on top */
+}
+
+
+/* LEFT – MAIN FORM */
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;  /* Allow form to take all available height */
+  justify-content: space-between;
+  height: 100%;  /* Ensure full height usage */
+}
+
+
+.profile-form {
+  background: transparent;
+  width: 100%;
+}
+
+
+.profile-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+
+.profile-row label {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+
+.profile-input {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid #cccccc;
+  padding: 16px 25px;
+  background: #e1e1e1;
+  font-size: 1.2rem;
+  outline: none;
+}
+
+
+/* Disclaimer text */
+.profile-disclaimer {
+  margin-top: 18px;
+  font-size: 0.8rem;
+  color: #555555;
+  text-align: center;
+}
+
+
+.disclaimer-label {
+  font-weight: 700;
+}
+
+
+/* RIGHT – IDENTITY VERIFICATION CARD */
+.profile-right {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  align-items: center;
+  height: 100%; /* Allow this side to grow and fill the space */
+}
+
+
+.identity-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 18px 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;  /* Allow card to grow and fill the space */
+  justify-content: flex-end; /* Ensure buttons align at the bottom */
+}
+
+
+.identity-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+
+.identity-text {
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 14px;
+  color: #555555;
+}
+
+
+/* Upload area */
+.upload-area {
+  width: 100%;
+  border-radius: 24px;
+  border: 2px solid #cccccc;
+  padding: 26px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+
+.upload-icon {
+  font-size: 44px;
+  color: #444444;
+  margin-bottom: 8px;
+}
+
+
+.upload-hint {
+  font-size: 0.85rem;
+  color: #555555;
+  margin: 0;
+}
+
+
+.upload-filename {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: #333333;
+}
+
+
+/* Optional image preview */
+.upload-preview {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+
+.upload-preview img {
+  width: 100%;
+  height: 100%;         /* Make image preview cover full area */
+  object-fit: contain;  /* Ensure the image scales properly */
+}
+
+
+/* Buttons */
+.identity-buttons {
+  display: flex;
+  flex-direction: column;  /* Stack buttons vertically */
+  gap: 15px;               /* Add space between buttons */
+  width: 100%;             /* Full width for buttons */
+}
+
+
+.btn-upload,
+.btn-create {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 0;
+  font-size: 1.2rem;       /* Larger button text */
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;             /* Make buttons stretch to fit */
+}
+
+
+.btn-upload {
+  background: #ffffff;
+  border: 1px solid #1d8aa5;
+  color: #1d8aa5;
+}
+
+
+.btn-upload:hover {
+  background: #e8f5f8;
+}
+
+
+.btn-create {
+  background: #1d8aa5;
+  color: #ffffff;
+}
+
+
+.btn-create:hover {
+  background: #166578;
+}
+
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .profile-main {
+    padding: 20px 16px 30px;
+  }
+
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+
+  .profile-row {
+    grid-template-columns: 1fr;
+    row-gap: 6px;
+  }
+
+
+  .profile-row label {
+    font-size: 1.05rem;
+  }
+
+
+  .identity-card {
+    margin-top: 12px;
+    max-width: 100%;
+  }
+}
+
+

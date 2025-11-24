@@ -2,6 +2,7 @@
 import React from "react";
 import "./HowItWorksPage.css";
 import MainNavbar from "../components/MainNavbar";
+import MainFooter from '../components/MainFooter';
 
 const HowItWorksPage = () => {
   return (
@@ -40,6 +41,7 @@ const HowItWorksPage = () => {
         </div>
       </div>
     </div>
+    <MainFooter />
     </>
   );
 };

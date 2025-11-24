@@ -1,0 +1,137 @@
+/* PendingPage Styles */
+.pending-page {
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align content to the top */
+  align-items: center;
+  min-height: 100vh; /* Ensure the page takes the full screen height */
+  padding-top: 10px; /* Reduce top padding to reduce space between navbar and content */
+  padding: 0 16px; /* Add some padding to prevent content touching edges */
+}
+
+.pending-main {
+  background: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-top: 10px; /* Reduce the margin to minimize the space */
+  margin-bottom: 20px; /* Space at the bottom to ensure no overlap */
+  max-height: calc(100vh - 150px); /* Adjust max-height for better fit */
+  overflow-y: auto; /* Allow scrolling inside the box if content overflows */
+}
+
+.pending-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.pending-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+  color: #555555;
+}
+
+.pending-message {
+  background-color: #f2f7fa;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.pending-info {
+  text-align: left;
+}
+
+.pending-status {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.pending-status .highlight {
+  color: #ff6b6b;
+}
+
+.pending-substatus {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.pending-note {
+  font-size: 1rem;
+  color: #666666;
+  margin-top: 15px;
+}
+
+.pending-next {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.pending-next ul {
+  list-style: none;
+  padding-left: 20px;
+  font-size: 1rem;
+  color: #555555;
+}
+
+.pending-next li {
+  margin-bottom: 10px;
+}
+
+.back-home-btn {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.back-home-link {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1d8aa5;
+  padding: 14px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.back-home-link:hover {
+  background-color: #166578;
+}
+
+/* Adjustments for mobile screens to ensure the content still fits without scrolling */
+@media (max-width: 767px) {
+  .pending-main {
+    padding: 24px 16px;  /* Reduce padding for mobile */
+    max-height: 80vh; /* Adjust the max height for mobile screens */
+  }
+
+  .pending-title {
+    font-size: 1.8rem; /* Adjust font size for smaller screens */
+  }
+
+  .pending-subtitle {
+    font-size: 1rem;
+  }
+
+  .pending-message {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .pending-info {
+    text-align: center; /* Center the info on mobile */
+  }
+
+  .back-home-link {
+    width: 100%;  /* Make the button full width on smaller screens */
+  }
+}

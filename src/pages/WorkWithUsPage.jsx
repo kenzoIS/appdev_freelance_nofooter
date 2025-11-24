@@ -1,9 +1,13 @@
 // src/pages/WorkWithUsPage.jsx
 import React from "react";
 import "./WorkWithUsPage.css";
+import MainNavbar from '../components/MainNavbar'; // Import the MainNavbar
+import MainFooter from '../components/MainFooter';
 
 const WorkWithUsPage = () => {
   return (
+    <>
+    <MainNavbar />
     <div className="work-page">
       <div className="work-main">
         <div className="work-content">
@@ -55,6 +59,8 @@ const WorkWithUsPage = () => {
       </div>
       {/* no footer here – global MainFooter will handle it */}
     </div>
+    <MainFooter />
+    </>
   );
 };
 
